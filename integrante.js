@@ -33,7 +33,7 @@ const bioElemento = document.getElementById("profile-bio");
 
 if (integrante && integrante.nome === "Fabio") {
   nomeElemento.textContent = integrante.nome;
-  imagemElemento.src = `img/imgTURMA/${integrante.foto}`;
+  imagemElemento.src = `img/imgTURMA/${integrante.foto}`; 
   imagemElemento.alt = `Foto de ${integrante.nome}`;
   bioElemento.textContent =
     "Meu nome é Fábio Santana, sou estudante do IFBA e tenho orgulho de ocupar esse território acadêmico como um homem negro. Acredito que educação é caminho para oportunidades, conhecimento e transformação. Minha presença também representa resistência, identidade e pertencimento";
